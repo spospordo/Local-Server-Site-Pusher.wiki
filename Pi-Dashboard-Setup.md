@@ -9,7 +9,7 @@ Contents:
 Type=Application
 Name=Chromium Kiosk
 Exec=chromium --kiosk --noerrdialogs --disable-infobars --incognito http://<url>:3000/smart-mirror
-# Exec=firefox-esr --kiosk http://pidocker.local:3000/smart-mirror
+# Exec=firefox-esr --kiosk http://<url>:3000/smart-mirror
 X-GNOME-Autostart-enabled=true
 
 PIR Control
